@@ -2,7 +2,7 @@ package Arrays06;
 
 public class ForEachLoop {
     static void main() { // used to traverse data structures here elements cannot modify
-    int[] arr={4,9,7,5,9,6}; // here one copy of the element is being form
+    int[] arr={4,8,7,5,9,6}; // here one copy of the element is being form
    for (int ele : arr){ // to print the array it is read out like for int array
    //     System.out.print(ele+" ");
     }
