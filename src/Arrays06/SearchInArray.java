@@ -2,7 +2,7 @@ package Arrays06;
 
 public class SearchInArray {
     static void main() {
-        int [] arr ={12,17,8,69,61,29};
+        int [] arr ={10,17,8,69,61,29};
         int target =69;
         boolean flag = false; // false means target does not contain array
         for (int i=0;i<arr.length;i++){
