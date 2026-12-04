@@ -2,7 +2,7 @@ package Arrays06;
 
 public class SecondMaximumElement {
     static void main() {
-        int [] arr ={ 5,10,10,7,3,8};
+        int [] arr ={ 5,10,11,7,3,8};
         int max = Integer.MIN_VALUE;
         int smax = Integer.MIN_VALUE;
         // calculate max
