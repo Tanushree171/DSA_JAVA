@@ -5,7 +5,7 @@ import java.util.Arrays;
 public class SortArrayBuiltIn {
     static void main() {
         // sort - ascending order
-        int [] arr = {4,1,5,7,8,9};
+        int [] arr = {4,1,5,7,8,9,3};
         print(arr);
         Arrays.sort(arr);
         print(arr);
