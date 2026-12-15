@@ -6,7 +6,7 @@ public class PermutationandCombination {
     static int fact(int x) {
         int f=1;
         for (int i=1;i<=x;i++){
-            f*=i;
+            f*=i; // Factorial of i
         }
         return f;
     }
