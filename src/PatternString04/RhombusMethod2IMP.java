@@ -14,7 +14,7 @@ public class RhombusMethod2IMP {
             for (int j=1;j<=nst;j++){
                 System.out.print("* ");
             }
-            nsp--;// number of spaces are decreasing here
+            nsp--;// means number of spaces are decreasing here
             nst+=2;// number of stars are increasing by 2
             System.out.println();
         }
