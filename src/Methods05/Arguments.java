@@ -7,7 +7,7 @@ public class Arguments {
         else System.out.println(c);
         }
     static void main() {
-        max(4,8,9);//arguments
+        max(4,8,9);//for arguments
     }
     }
 
