@@ -13,7 +13,7 @@ public class Sprial {
                 if (j>n) b = 2*n-j;
                 System.out.print(Math.min(a,b)+" ");
                // if (i<j) System.out.print(i+" ");
-            //else System.out.print(j+" "); // in short we can write sout(Math.min(i,j)+" ");
+            //else System.out.print(j+" ");  in short we can write sout(Math.min(i,j)+" ");
             } // or by using ternary condition sout(((i<j) ? i : j)+" ");
             System.out.println();
         }
