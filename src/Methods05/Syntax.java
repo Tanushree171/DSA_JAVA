@@ -5,7 +5,7 @@ public class Syntax {
         taanu(); // here main function is calling function name taanu
     }
     static void taanu() {// so it will come here after the main function
-        System.out.println("jaanu"); // and sees this it will get print first
+        System.out.println("Jannu"); // and sees this it will get print first
         ashi();// then after printing it sees another function name ashi so it will go there
     }
     static void ashi() {//it comes here after taanu function
