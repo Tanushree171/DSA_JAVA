@@ -12,10 +12,10 @@ public class Bridge {
         System.out.println();
         int nsp=1;
         for (int i=1;i<=n-1;i++){ //lines
-            for (int j=1;j<=n-i;j++){ //stars
+            for (int j=1;j<=n-i;j++){ //for stars
                 System.out.print("* ");
             }
-            for (int j=1;j<=nsp;j++){ //spaces
+            for (int j=1;j<=nsp;j++){ //for spaces
                 System.out.print("  ");
             }
             for (int j=1;j<=n-i;j++){
