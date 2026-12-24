@@ -7,7 +7,7 @@ public class PassByValueAndReference {
     static void main() {
         int x =6;
         System.out.println(x);
-    change(x);// here only values goes
+    change(x);// only values goes here
         System.out.println(x);
     }
 }
