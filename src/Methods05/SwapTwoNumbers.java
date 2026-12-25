@@ -6,7 +6,7 @@ public class SwapTwoNumbers {
         System.out.println(a+" "+b);
         int temp =a;
         a=b;
-        b=temp;
+        b=temp;// used to swap the numbers
         System.out.println(a+" "+b);
     }
 }
