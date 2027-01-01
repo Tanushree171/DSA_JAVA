@@ -14,7 +14,7 @@ public class GreatestOfThree {
         //  if (a>b && a>c) System.out.println(a);
         // else if (b>a && b>c) System.out.println(b);
         //   else System.out.println(c);
-        if (a >= b) { //nested if else
+        if (a >= b) { //nested if else condition
             if (a >= c) System.out.println(a);
             else System.out.println(c);//c>a
         } else { // b>a
